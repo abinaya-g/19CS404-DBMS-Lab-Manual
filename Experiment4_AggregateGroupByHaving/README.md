@@ -39,122 +39,188 @@ HAVING condition;
 **Question 1**
 --
 -- Paste Question 1 here
+<img width="1128" height="585" alt="image" src="https://github.com/user-attachments/assets/ee80cc49-949c-4db5-a53d-725b8add6780" />
+
 
 ```sql
--- Paste your SQL code below for Question 1
+SELECT Specialty,
+       COUNT(*) AS TotalDoctors
+FROM Doctors
+GROUP BY Specialty;
+
 ```
 
 **Output:**
+<img width="792" height="625" alt="image" src="https://github.com/user-attachments/assets/27ace8a9-b0f0-4eb1-b2b1-eba0404d617b" />
 
-![Output1](output.png)
 
 **Question 2**
 ---
 -- Paste Question 2 here
+<img width="802" height="581" alt="image" src="https://github.com/user-attachments/assets/5c5c93b0-5127-4129-8eb4-4e51efe924ac" />
+
 
 ```sql
--- Paste your SQL code below for Question 2
+SELECT DoctorID,
+       COUNT(*) AS TotalAppointments
+FROM Appointments
+GROUP BY DoctorID;
+
 ```
 
 **Output:**
 
-![Output2](output.png)
+<img width="868" height="592" alt="image" src="https://github.com/user-attachments/assets/2ccd522c-af34-4e80-b384-e3002a1a6a98" />
+
 
 **Question 3**
 ---
 -- Paste Question 3 here
+<img width="1126" height="585" alt="image" src="https://github.com/user-attachments/assets/11dbcd9b-9f72-45c7-92ac-642f0f18f87d" />
+
 
 ```sql
--- Paste your SQL code below for Question 3
+SELECT Medication,
+       COUNT(*) AS TotalPrescriptions
+FROM Prescriptions
+GROUP BY Medication;
+
 ```
 
 **Output:**
 
-![Output3](output.png)
+<img width="802" height="750" alt="image" src="https://github.com/user-attachments/assets/dc7791b2-4792-4355-929e-50eaae6ed732" />
+
 
 **Question 4**
 ---
--- Paste Question 4 here
+
+<img width="1011" height="577" alt="image" src="https://github.com/user-attachments/assets/fa53a58a-70cf-41b3-b544-26faf9a3ada7" />
+
 
 ```sql
--- Paste your SQL code below for Question 4
+SELECT AVG(LENGTH(email)) AS avg_email_length
+FROM customer;
+
 ```
 
 **Output:**
 
-![Output4](output.png)
+<img width="552" height="355" alt="image" src="https://github.com/user-attachments/assets/736fafe4-9b57-44fa-b898-4e36399b99e9" />
+
 
 **Question 5**
 ---
 -- Paste Question 5 here
+<img width="1000" height="517" alt="image" src="https://github.com/user-attachments/assets/faf1e038-4629-468d-8c76-b448a616dc2e" />
+
 
 ```sql
--- Paste your SQL code below for Question 5
+SELECT COUNT(*) AS COUNT
+FROM employee
+WHERE age > 32;
+
 ```
 
 **Output:**
 
-![Output5](output.png)
+<img width="396" height="256" alt="image" src="https://github.com/user-attachments/assets/729523df-3748-4273-ad34-57f7978e1fdc" />
+
 
 **Question 6**
 ---
 -- Paste Question 6 here
+<img width="860" height="481" alt="image" src="https://github.com/user-attachments/assets/cbf1a0f3-22e7-42af-a8ab-3a76089fcca5" />
 
 ```sql
--- Paste your SQL code below for Question 6
+SELECT AVG(income) AS Average_Salary
+FROM employee;
+
 ```
 
 **Output:**
+<img width="565" height="325" alt="image" src="https://github.com/user-attachments/assets/e6b54e3a-16d1-490a-82b4-167eadfd9e69" />
 
-![Output6](output.png)
 
 **Question 7**
 ---
 -- Paste Question 7 here
+<img width="1071" height="547" alt="image" src="https://github.com/user-attachments/assets/b5f5bc40-03ca-4f6c-b80a-d42e447a58ef" />
+
 
 ```sql
--- Paste your SQL code below for Question 7
+SELECT COUNT(DISTINCT age) AS COUNT
+FROM employee;
+
 ```
 
 **Output:**
 
-![Output7](output.png)
+
+<img width="423" height="258" alt="image" src="https://github.com/user-attachments/assets/369a1d36-9b96-4458-b4a3-086981d7ff59" />
 
 **Question 8**
 ---
--- Paste Question 8 here
+
+<img width="1225" height="297" alt="image" src="https://github.com/user-attachments/assets/567d6164-9ad8-4be9-8482-79792a5cf7fe" />
+
 
 ```sql
--- Paste your SQL code below for Question 8
+SELECT category_id,
+       AVG(Price)
+FROM products
+GROUP BY category_id
+HAVING AVG(Price) BETWEEN 10 AND 15;
+
 ```
 
 **Output:**
 
-![Output8](output.png)
+
+<img width="682" height="333" alt="image" src="https://github.com/user-attachments/assets/bb657b48-2e19-4652-945f-382f0ee7ef01" />
+
 
 **Question 9**
 ---
--- Paste Question 9 here
+
+<img width="1241" height="265" alt="image" src="https://github.com/user-attachments/assets/41679b7b-865f-4fe2-bb20-81bad8c39721" />
+
 
 ```sql
--- Paste your SQL code below for Question 9
+SELECT (age / 5) * 5 AS age_group,
+       AVG(age)
+FROM customer1
+GROUP BY age_group
+HAVING AVG(age) < 24;
+
 ```
 
 **Output:**
 
-![Output9](output.png)
+
+<img width="660" height="317" alt="image" src="https://github.com/user-attachments/assets/2aa7d9f9-d590-4f50-88e7-21abee044695" />
+
 
 **Question 10**
 ---
--- Paste Question 10 here
+
+<img width="1175" height="516" alt="image" src="https://github.com/user-attachments/assets/de6eada6-ae10-46de-bead-1a309e64262d" />
+
 
 ```sql
--- Paste your SQL code below for Question 10
+SELECT address,
+       AVG(salary)
+FROM customer1
+GROUP BY address
+HAVING AVG(salary) > 5000;
+
 ```
 
 **Output:**
 
-![Output10](output.png)
+
+<img width="612" height="392" alt="image" src="https://github.com/user-attachments/assets/7b9ccdf9-4f91-442e-8849-0828508636b0" />
+
 
 
 ## RESULT
